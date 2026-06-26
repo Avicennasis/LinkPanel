@@ -57,7 +57,7 @@ $.ajax({
                 count=count+1;
             }
         });
-        if(count = 0) {
+        if(count === 0) {
             $('#dashboard').html('<div class="col-sm-12 text-center"><div class="space"></div><div class="space"></div><div class="space"></div><i class="fab fa-linux fa-10x"></i><h4>{{ __('linkpanel.no_results_found') }}</h4><div class="space"></div><a href="/servers" class="btn btn-primary">{{ __('linkpanel.add_new_server') }}!</a><div class="space"></div></div>');
         }
     }
